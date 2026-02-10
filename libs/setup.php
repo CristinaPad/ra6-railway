@@ -15,11 +15,11 @@ $config->set('viewsFolder', 'views/');
 //$config->set('dbpass', '');
 
 
-$config->set('dbhost', 'metro.proxy.rlwy.net:17748');
+$config->set('dbhost', 'hopper.proxy.rlwy.net:52966');
 $config->set('dbname', 'railway');
 $config->set('dbuser', 'root');
-$config->set('dbpass', 'wZrziBbCXntwUfmOBfJOWyEpdsfgCgPd');
-//mysql://root:wZrziBbCXntwUfmOBfJOWyEpdsfgCgPd@metro.proxy.rlwy.net:17748/railway
+$config->set('dbpass', 'WTuBYcBXehCVgPdBEbqeqdRnWLTWwUPh');
+//mysql://root:WTuBYcBXehCVgPdBEbqeqdRnWLTWwUPh@hopper.proxy.rlwy.net:52966/railway
 
 
 ?>
